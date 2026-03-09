@@ -1,0 +1,13 @@
+namespace iroh {
+    interface IrohNode {
+        string node_id();
+    };
+
+    [Throws=BindingError]
+    IrohNode create_node();
+};
+
+[Error]
+enum BindingError {
+    "Generic",
+};

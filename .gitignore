@@ -1,0 +1,41 @@
+# .NET
+[Bb]in/
+[Oo]bj/
+*.user
+*.userprep
+*.userprefs
+*.log
+*.tlb
+*.tlh
+*.bak
+*.cache
+*.ilk
+*.log
+*.pdb
+*.vsidx
+*.vshost.exe
+*.vshost.exe.config
+*.vshost.exe.manifest
+*.xml
+Default.rd.xml
+Client.requested_notifications.lock
+![TestResults]
+[Tt]est[Rr]esult*
+*.visualstudio.opendb
+*.VC.db
+
+# Rust
+/rust/target/
+Cargo.lock
+
+# Iroh subfolders (if they are separate clones, we might want to ignore them or handle them)
+# For now, let's treat the root as the main repo.
+# If iroh and iroh-ping are submodules, they should be handled as such.
+# If they are just folders, we keep them.
+
+# IDEs
+.vs/
+.vscode/
+*.swp
+*.swo
+.DS_Store
